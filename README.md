@@ -8,7 +8,7 @@
 - **网格数据**：保存每格的颜色索引，方便二次开发
 
 本项目使用 **Lab 感知色差**进行最近邻色卡匹配，并支持可选的 **Floyd–Steinberg 抖动**，让小尺寸网格下的效果更接近原图。
-![img.png](img.png)
+![img.png](image/img.png)![img.png](img.png)
 ---
 
 ## 功能特性
